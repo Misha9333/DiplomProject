@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Diplom Chess</string>
+    <string name="app_description">Шахматы: игра вдвоём, против бота и тренировка тактики. Работает без интернета.</string>
+</resources>
